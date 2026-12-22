@@ -31,8 +31,8 @@ Byt det som står efter "Jag vill använda" mot det du ska göra (se tabellen). 
 
 | Du ska | Kör |
 |---|---|
-| Göra Keynote-presentationer i Antrops mall | `curl -fsSL https://raw.githubusercontent.com/antrop-ab/antrop-setup/main/setup.sh \| bash -s -- --org antrop-ab --plugins antrop-toolbox` |
-| Använda alla Antrops Claude-verktyg (Keynote, personas, sälj och anbud) | `curl -fsSL https://raw.githubusercontent.com/antrop-ab/antrop-setup/main/setup.sh \| bash -s -- --org antrop-ab --plugins antrop-toolbox,antrop-personas,antrop-sales` |
+| Göra presentationer (Keynote eller webb), AI-bilder, intervjuguider, transkriberingar och bättre svenska texter | `curl -fsSL https://raw.githubusercontent.com/antrop-ab/antrop-setup/main/setup.sh \| bash -s -- --org antrop-ab --plugins antrop-toolbox` |
+| Använda alla Antrops Claude-verktyg (raden ovan plus personas, sälj och anbud) | `curl -fsSL https://raw.githubusercontent.com/antrop-ab/antrop-setup/main/setup.sh \| bash -s -- --org antrop-ab --plugins antrop-toolbox,antrop-personas,antrop-sales` |
 | Bygga prototyper i kod | `curl -fsSL https://raw.githubusercontent.com/antrop-ab/antrop-prototype-template/main/scripts/bootstrap.sh \| bash` (se [prototypmallen](https://github.com/antrop-ab/antrop-prototype-template)) |
 | Göra analyser ur Kleer | mallens eget skript, se antrop-analys (privat, be Erik om åtkomst) |
 
@@ -75,7 +75,7 @@ Skriptet kan köras om hur många gånger som helst: det som redan är klart hop
 
 Mallarnas egna `scripts/bootstrap.sh` hämtar och kör det här först och gör sedan sitt eget:
 
-- [antrop-prototype-template](https://github.com/antrop-ab/antrop-prototype-template): `--node --org antrop-ab --gh-scopes workflow`, sedan prototyp och Vercel
+- [antrop-prototype-template](https://github.com/antrop-ab/antrop-prototype-template): `--node --org antrop-ab --gh-scopes workflow`, sedan prototypen (publiceringen går via GitHub Actions, utan Vercel-inloggning)
 - antrop-analys: `--uv`, sedan analysmapp och Kleer-nyckel
 - sj-design-code-template: `--node`, sedan prototyp och Vercel
 
